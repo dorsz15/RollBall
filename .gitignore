@@ -16,6 +16,7 @@ captures/
 *.aab
 *.apk
 output-metadata.json
+app/build/
 
 # IntelliJ
 *.iml
@@ -24,9 +25,18 @@ misc.xml
 deploymentTargetDropDown.xml
 render.experimental.xml
 
+.idea/caches/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/libraries/
+.idea/inspectionProfiles/
+
 # Keystore files
 *.jks
 *.keystore
+keystore.properties
 
 # Google Services (e.g. APIs or Firebase)
 google-services.json
