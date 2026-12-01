@@ -18,6 +18,15 @@ android {
         version = release(37)
     }
 
+    signingConfigs {
+        getByName("debug") {
+            storeFile = file("keystore/shared-debug.keystore")
+            storePassword = "rollball123"
+            keyAlias = "rollball_debug"
+            keyPassword = "rollball123"
+        }
+    }
+
     defaultConfig {
         applicationId = "roll.ball"
         minSdk = 33
@@ -33,12 +42,16 @@ android {
     }
 
     buildTypes {
+        getByName("debug") {
+            signingConfig = signingConfigs.getByName("debug")
+        }
         release {
             // R8 potrafi wyciąć klasy używane przez JNI (Jolt, Filament) - na razie wyłączone
             optimization {
                 enable = false
             }
         }
+
     }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
