@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "675198822841",
+    "project_id": "rollball-141",
+    "storage_bucket": "rollball-141.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:675198822841:android:01740f0c28aa1169362e68",
+        "android_client_info": {
+          "package_name": "roll.ball"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "675198822841-n3ntghreh2ua6on1gugbg4l1ajfnr19c.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "roll.ball",
+            "certificate_hash": "3b2a7966a2674c4e2f5f1080156656dc11d446db"
+          }
+        },
+        {
+          "client_id": "675198822841-pgpr1bnfl3eue33di3b5cp3sv4p1dvet.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "roll.ball",
+            "certificate_hash": "6e7d7ce95a265a32e5c33f25364ef5f3a2d788ed"
+          }
+        },
+        {
+          "client_id": "675198822841-4hhij0p1mcghkdgli2pbee037cp4svmr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBqPcZOA_zmcahqYZAA_c4qTEOIgwIrxko"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "675198822841-4hhij0p1mcghkdgli2pbee037cp4svmr.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
